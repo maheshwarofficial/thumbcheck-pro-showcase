@@ -8,7 +8,7 @@
     <img src="https://img.youtube.com/vi/JsVcdwiOais/maxresdefault.jpg" width="75%" alt="Watch Full Project Walkthrough on YouTube" />
   </a>
   <br/>
-  <sub><i>Click the thumbnail above to watch the full demo on YouTube</i></sub>
+  <sub><i>Click the thumbnail above to watch the full on YouTube</i></sub>
 </div>
 <br/>
 
